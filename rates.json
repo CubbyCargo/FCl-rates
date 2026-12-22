@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:19:46Z",
+  "generated_at": "2026-12-22T14:47:37Z",
   "source_file": "Customer Rate Tariff Template_Week 52_2026.xlsx",
   "destinations": {
     "TT": {
@@ -79,7 +79,7 @@
       ],
       "CHINA / TRINIDAD & TOBAGO": [
         {
-          "pol": "Shenzhen/Shanghai/Ningbo/Xiamen/Shekou/Yantian/Qingdao)",
+          "pol": "Shenzhen/Shanghai/Ningbo/Xiamen/Shekou/Yantian/Qingdao",
           "pod": "Port of Spain/Point Lisas",
           "size": "20ft",
           "commodity": "FAK",
@@ -100,7 +100,7 @@
           "total_with_insurance": 8603.0
         },
         {
-          "pol": "Shenzhen/Shanghai/Ningbo/Xiamen/Shekou/Yantian/Qingdao)",
+          "pol": "Shenzhen/Shanghai/Ningbo/Xiamen/Shekou/Yantian/Qingdao",
           "pod": "Port of Spain/Point Lisas",
           "size": "40ft",
           "commodity": "FAK",
@@ -121,7 +121,7 @@
           "total_with_insurance": 8653.0
         },
         {
-          "pol": "Gaoming",
+          "pol": "Foshan/Gaoming",
           "pod": "Port of Spain/Point Lisas",
           "size": "20ft",
           "commodity": "FAK",
@@ -142,7 +142,7 @@
           "total_with_insurance": 8753.0
         },
         {
-          "pol": "Gaoming",
+          "pol": "Foshan/Gaoming",
           "pod": "Port of Spain/Point Lisas",
           "size": "40ft",
           "commodity": "FAK",
@@ -247,7 +247,7 @@
           "total_with_insurance": 8803.0
         },
         {
-          "pol": "Dalian/Gaoming(Foshan)/Sanshui/Yunfu/Nansha/Huangpu/Guangzhou",
+          "pol": "Dalian/Gaoming/Foshan/Sanshui/Yunfu/Nansha/Huangpu/Guangzhou",
           "pod": "Port of Spain",
           "size": "20ft",
           "commodity": "FAK",
@@ -268,7 +268,7 @@
           "total_with_insurance": 8728.38
         },
         {
-          "pol": "Dalian/Gaoming(Foshan)/Sanshui/Yunfu/Nansha/Huangpu/Guangzhou",
+          "pol": "Dalian/Gaoming/Foshan/Sanshui/Yunfu/Nansha/Huangpu/Guangzhou",
           "pod": "Port of Spain",
           "size": "40ft",
           "commodity": "FAK",
